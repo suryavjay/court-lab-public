@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Court Lab · Sample league</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="math.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#today"><img src="icon.svg" width="30" height="30" alt="">Court Lab</a>
+    <nav aria-label="Main navigation">
+      <a href="#today" data-tab="today">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18M7 14h2m3 0h4m-9 3h2"/></svg>
+        Slate
+      </a>
+      <a href="#lab" data-tab="lab">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M12 5v14M2 10h3v4H2m20 0h-3v-4h3"/><circle cx="12" cy="12" r="2.6"/></svg>
+        <span><span class="nav-long">Matchup </span>Lab</span>
+      </a>
+      <a href="#teams" data-tab="teams">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="10" width="6" height="10" rx="1.5"/><rect x="9" y="4" width="6" height="16" rx="1.5"/><rect x="15" y="13" width="6" height="7" rx="1.5"/></svg>
+        <span><span class="nav-long">Team </span>Ratings</span>
+      </a>
+      <a href="#model" data-tab="model">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v14a2 2 0 0 0 2 2h16M6 15l5-6 4 3 6-8"/></svg>
+        Model
+      </a>
+      <a href="#paper" data-tab="paper" aria-label="Paper trading">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21zM9 8h6M9 12h4"/></svg>
+        <span>Paper<span class="nav-long"> trading</span></span>
+      </a>
+    </nav>
+    <div class="utilities">
+      <span>Sample league</span>
+      <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 14.6A9 9 0 0 1 9.4 3.2a9 9 0 1 0 11.4 11.4Z"/></svg>
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.8v2.1M12 20v2.1M1.8 12h2.1M20 12h2.1M4.8 4.8l1.5 1.5M17.7 17.7l1.5 1.5M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="wrap" tabindex="-1">
+  <p role="status">Loading sample games…</p>
+  <noscript>This demo requires JavaScript.</noscript>
+</main>
+<footer class="wrap">
+  <span>Fictional teams, games and prices. All results are simulated.</span>
+  <a href="data.json">View sample data</a>
+</footer>
+</body>
+</html>
